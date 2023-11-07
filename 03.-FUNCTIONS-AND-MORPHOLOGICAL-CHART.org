@@ -1,0 +1,27 @@
+|     |                                         ACTIVITY 1                                                          |                    |
+
+|Team 13	|Functions from User Perspective|	Functions from Designer perspective|
+|1.|	Start/ Stop Button|	Sturdy and reliable mechanical design|
+|2.|	Select design|	Motor control|
+|3.|Customize Design |	Software to design and store rangoli patterns |
+|4.|	Load / Save design	|Allow users to customize rangoli designs|
+|5.|Monitor progress	|Design a user friendly interfaced software|
+
+|6.|Emergency stop|	Implement saftey features|
+|7.|Speed control	|Implement error detecion|
+|8.|Error notification	|Progress tracking|
+|9.|Maintenance|	Maintenance|
+|10.|Design preview	|Power management|
+|11.|Design sharing|	Remote monitoring for updates|
+|12.| |Effecient and easy to use machine|
+
+
+|MORPHOLOGICAL CHART|  |||||
+|Serial No.|	Subfunctions|	Means 1	|Means 2|	Means 3|	Means 4|
+|1|	Movement|
+
+	
+	
+	
+	
+	
