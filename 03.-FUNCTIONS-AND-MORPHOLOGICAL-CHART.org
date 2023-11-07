@@ -16,9 +16,13 @@
 |12.| |Effecient and easy to use machine|
 
 
+
+
 |MORPHOLOGICAL CHART|  |||||
 |Serial No.|	Subfunctions|	Means 1	|Means 2|	Means 3|	Means 4|
-|1|	Movement|
+|1|	Movement|![d](https://github.com/D-Division-2023-24-Odd/Repo-13/assets/146456506/ae90215c-5f0b-4714-84cd-1ab0f39f6a0e)|
+
+
 
 	
 	
