@@ -1,12 +1,9 @@
-|   ROLL NO   |   |   SRN          |                       |       STUDENT NAME  |
-
-   
- |  406     |      |      01FE23BME006  |                        |       ANANTH POTNIS |
-  | 413      |     |     01FE23BME013 |                          |      VAISHNAVI PATIL|
-  |436       |     |01FE23BME106|                              | SURAJKUMAR B|
-
- 
-
+  | ROLL NO  |     |  SRN             |                          |       STUDENT NAME   | 
+  | 406      |     |01FE23BME006      |                          | ANANTH POTNIS        |
+  | 413      |     | 01FE23BME413     |                          | VAISHNAVI PATIL      |
+  |436       |     |01FE23BME106      |                          | SURAJKUMAR B         |
+  |475       |     |01FE23BBT045      |                          | BASAVCHETAN BILLUR   |
+  |425       |     |01FE23BME425      |                          | POOJA ANGADI         |
 
 
 
