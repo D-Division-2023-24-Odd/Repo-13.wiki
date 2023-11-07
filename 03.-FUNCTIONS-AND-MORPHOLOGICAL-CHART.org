@@ -20,7 +20,7 @@
 
 |MORPHOLOGICAL CHART|  |||||
 |Serial No.|	Subfunctions|	Means 1	|Means 2|	Means 3|	Means 4|
-|1|	Movement|![d](https://github.com/D-Division-2023-24-Odd/Repo-13/assets/146456506/ae90215c-5f0b-4714-84cd-1ab0f39f6a0e)|
+|1|	Movement|![d](![d](https://github.com/D-Division-2023-24-Odd/Repo-13/assets/146456506/bf3f6158-7835-4c38-9a1b-0451eeb0e7e3)|
 
 
 
