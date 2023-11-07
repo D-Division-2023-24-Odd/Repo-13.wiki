@@ -1,0 +1,33 @@
+| S NO | Questions                                     |Answers|Objective|Functions|Constraints|
+|1|Should the machine be portable or fixed?|It must be a portable machine|yes|no|no|
+|2.|What should be the colour of the rangoli?|White|no|no|yes|
+|3.|The rangoli should be of how many strips and layers?|Four strips|no|no|yes|
+|4.|What should be the dimension of the machine?|It should be of 2ft x 2ft x 2ft|no|no|yes|
+|5.|What must be the weight of the bot?|Less than 1kg|no|no|yes|
+|6.|Should the designs of the rangoli be fixed or it should be ableto change the designs as per the requirements of the user?|Yes , it should be able to change the designs as per the user|yes|yes|no|
+|7.|Do you want it to be manual , semi automatic or fully automatic?|Semi automatic|	yes|	yes|	no|
+|8.|Do you want the machine to move around and draw the rangoli?|	Yes|	no|	yes|	no|
+|9.|How much rangoli it should be able to store at maximum?	|500 gm|	no|	no|	yes|
+|10.|What is the budget for this bot?	|2000 Rs	|no|	no|	yes|
+
+
+
+Problem Definition :
+ Design a machine which should be able to draw rangoli patterns as per the user requirments . It should be
+ portable and flexible enough to move around and should store white rangoli and be able to dispense the rangoli. The dimension 
+ of the machine should 2ft x 2ft x 2ft . It should be less than one kg and also should be semi-automatic . The budget of the client 
+ for this machine is 2000rs.
+
+
+				
+				
+				
+				
+				
+				
+				
+				
+			
+			
+			
+			
