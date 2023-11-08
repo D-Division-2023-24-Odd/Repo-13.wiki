@@ -1,6 +1,6 @@
 |     |                                         ACTIVITY 1                                                          |                    |
 
-|Team 13	|Functions from User Perspective|	Functions from Designer perspective|
+|S NO|Functions from User Perspective|	Functions from Designer perspective|
 |1.|	Start/ Stop Button|	Sturdy and reliable mechanical design|
 |2.|	Select design|	Motor control|
 |3.|Customize Design |	Software to design and store rangoli patterns |
