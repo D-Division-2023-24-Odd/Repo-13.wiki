@@ -18,10 +18,6 @@
 
 
 
-|MORPHOLOGICAL CHART|  |||||
-|Serial No.|	Subfunctions|	Means 1	|Means 2|	Means 3|	Means 4|
-|1|	Movement|https://user-images.githubusercontent.com/146456506/281129533-bf3f6158-7835-4c38-9a1b-0451eeb0e7e3.png|
-
 
 
 	
