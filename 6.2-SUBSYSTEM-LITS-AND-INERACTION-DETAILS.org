@@ -1,0 +1,58 @@
+|Activity 2.2  : Subsystem List|
+
+
+	
+|SL. No. | Subsystem|
+
+|1 | Storage unit|
+|2 | Movement unit|
+|3 | Dispensing unit|
+|4 | User interaction|
+|5 | Indication unit|
+|6 | Detection unit|
+
+
+
+|Activity 3  : Interaction Details |
+
+
+
+|Subsystem 1|	Subsystem 2|	Subsystem 3	|Subsystem 4	|Subsystem 5	|Subsystem 6|
+|Spatial|	FALSE	|TRUE|	FALSE|	TRUE|	FALSE|
+|Data 	|TRUE	|TRUE|	TRUE	|TRUE	|TRUE|
+|Material|	FALSE|	TRUE|	FALSE|	TRUE|FALSE|
+
+
+
+|Subsystem 2|	Subsystem 1|	Subsystem 3|	Subsystem 4|	Subsystem 5|	Subsystem 6|
+|Spatial	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE|
+|Data |	TRUE	|TRUE	|TRUE|	TRUE|	TRUE|
+|Material	|FALSE	|TRUE	|FALSE|	FALSE|	FALSE|
+
+
+					
+|Subsystem 3	|Subsystem 1|	Subsystem 2	|Subsystem 4|	Subsystem 5|	Subsystem 6|
+|Spatial|	TRUE|	FALSE|	FALSE|	FALSE|	FALSE|
+|Data 	|TRUE|	TRUE|	TRUE|	TRUE	|TRUE|
+|Material|	TRUE|	FALSE|	FALSE|	FALSE|	FALSE|
+	
+
+				
+|Subsystem 4|	Subsystem 1 |	Subsystem 2|	Subsystem 3	|Subsystem 5|	Subsystem 6|
+|Spatial|	FALSE|	FALSE	|FALSE|	FALSE|	FALSE|
+|Data |	TRUE|	TRUE|	TRUE|	TRUE|	TRUE|
+|Material	|FALSE	|FALSE	|FALSE|	FALSE|	FALSE|
+	
+
+				
+|Subsystem 5|	Subsystem 1 	|Subsystem 2|	Subsystem 3|	Subsystem 5	|Subsystem 6|
+|Spatial	|FALSE	|FALSE|	FALSE|	FALSE|	FALSE|
+|Data |	TRUE|	TRUE	|TRUE|	TRUE|	TRUE|
+|Material|	FALSE|	FALSE|	FALSE|	FALSE|	FALSE|
+	
+
+				
+|Subsystem 6	|Subsystem 1 |	Subsystem 2	|Subsystem 3	|Subsystem 5|	Subsystem 6|
+|Spatial	|FALSE	|FALSE	|FALSE	|FALSE|	FALSE|
+|Data |	FALSE	|TRUE	|TRUE	|TRUE	|TRUE|
+|Material	|FALSE	|FALSE	|FALSE|	FALSE|	FALSE|	
