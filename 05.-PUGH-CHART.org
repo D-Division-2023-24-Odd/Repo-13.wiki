@@ -21,7 +21,7 @@
 
 
 
-|||Task 3 : Justification for the scores given|
+||Task 3 : Justification for the scores given|||
 |Design No.	|Objective|	Score Allocated	|Justification for the Score|
 |1|	Portability|	0|	it is comparatively same |
 |	|Designs modifying flexibility| 	16	|Multiple arms would be much flexible in designs|
