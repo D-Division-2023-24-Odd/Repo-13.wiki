@@ -14,7 +14,7 @@
 
 
 
-** Problem Definition :
+** Problem Definition 
  Design a machine which should be able to draw rangoli patterns as per the user requirments . It should be
  portable and flexible enough to move around and should store white rangoli and be able to dispense the rangoli. The dimension 
  of the machine should 2ft x 2ft x 2ft . It should be less than one kg and also should be semi-automatic . The budget of the client 
